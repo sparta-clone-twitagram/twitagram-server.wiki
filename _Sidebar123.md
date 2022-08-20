@@ -2,5 +2,5 @@
     <br/>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;스파르타  <br/>
     <br/>
-르탄이<br/>
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;르탄이<br/>
 
