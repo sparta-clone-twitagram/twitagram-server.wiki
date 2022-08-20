@@ -1,6 +1,6 @@
 사용 설명서<br/>
     <br/>
-&nasp&nasp&nasp&nasp스파르타  <br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;스파르타  <br/>
     <br/>
-&nasp;&nasp;&nasp;&nasp;&nasp;&nasp;&nasp;&nasp;르탄이<br/>
+르탄이<br/>
 
